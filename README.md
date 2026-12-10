@@ -78,7 +78,7 @@ The project includes two Power BI dashboard views:
 
 
 ### 2. Business Insights Dashboard
-
+![Business Insights Dashboard](./Superstore_Business_Insights.png)
 
 ### Dashboard Features
 
