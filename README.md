@@ -76,7 +76,7 @@ The project includes two Power BI dashboard views:
 
 ### 1. Sales & Profitability Dashboard
 
-![Sales & Profitability Dashboard](Superstore_Sales_Profitability.png)
+![Sales & Profitability Dashboard](./Superstore_Sales_Profitability.png)
 
 ### 2. Business Insights Dashboard
 
