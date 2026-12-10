@@ -75,10 +75,10 @@ The primary objective is to identify sales trends, evaluate profitability, and u
 The project includes two Power BI dashboard views:
 
 ### 1. Sales & Profitability Dashboard
-
+![Sales & Profitability Dashboard](./superstore_sales_profitability.webp)
 
 ### 2. Business Insights Dashboard
-![Business Insights Dashboard](./Superstore_Business_Insights.png)
+
 
 ### Dashboard Features
 
