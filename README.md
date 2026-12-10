@@ -70,14 +70,16 @@ The primary objective is to identify sales trends, evaluate profitability, and u
 
 4. **Seasonal Sales Trends:** Sales peaked during Q4 and September, exceeding $300K in strong months, while January and February showed comparatively weaker performance.
 
+
 ## 📊 Power BI Dashboards
 
-The project includes two Power BI dashboard views:
-
 ### 1. Sales & Profitability Dashboard
-![Sales & Profitability Dashboard](./superstore_sales_profitability.webp)
+
+![Sales & Profitability Dashboard](./Superstore_Sales%20%26%20Profitability_Dashboard.png)
 
 ### 2. Business Insights Dashboard
+
+![Business Insights Dashboard](./Superstore_Business%20Insight_dashboard.png)
 
 
 ### Dashboard Features
